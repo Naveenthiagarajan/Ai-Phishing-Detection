@@ -1,0 +1,35 @@
+# Python virtual environment and cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files (keep raw dataset in repository, or exclude large files if needed)
+# For Phase 1, we will keep data/raw/ and data/processed/ but exclude cache/temp
+data/processed/*.csv
+!data/raw/phishing_urls.csv
+
+# Saved Models
+models/*.joblib
+
+# Outputs & Plots
+outputs/*.png
+outputs/*.jpg
+
+# IDE settings
+.vscode/
+.idea/
+.project
+.pydevproject
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

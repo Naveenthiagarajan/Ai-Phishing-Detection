@@ -1,0 +1,46 @@
+================================================================================
+AI PHISHING DETECTION FRAMEWORK - GENERALIZATION REPORT
+================================================================================
+Training Date       : 2026-07-13 22:14:44
+Best Model Selected : Random Forest
+Decision Threshold  : 0.4700 (on Phishing probability)
+
+1. MODEL METRICS (Test set)
+--------------------------------------------------------------------------------
+Accuracy            : 98.76%
+Precision           : 98.21%
+Recall              : 95.56%
+F1-Score            : 96.87%
+ROC-AUC             : 0.9959
+Balanced Accuracy   : 97.56%
+Matthews Corrcoef   : 0.9611
+
+2. DETECTED FEATURE BIAS (Permutation Audit)
+--------------------------------------------------------------------------------
+None detected. Model uses a balanced set of features.
+
+3. TRAILING SLASH EQUIVALENCE
+--------------------------------------------------------------------------------
+URL: https://amazon.com  vs  https://amazon.com/
+- Features Identical : True
+- Predictions Match  : True
+
+4. GENERALIZATION TEST ON UNSEEN LEGITIMATE DOMAINS (Out of Sample)
+--------------------------------------------------------------------------------
+  - https://chatgpt.com                 -> Legitimate (Confidence: 88.01%)
+  - https://react.dev                   -> Legitimate (Confidence: 83.92%)
+  - https://spring.io                   -> Legitimate (Confidence: 93.86%)
+  - https://huggingface.co              -> Legitimate (Confidence: 88.13%)
+  - https://leetcode.com                -> Legitimate (Confidence: 81.35%)
+  - https://python.org                  -> Legitimate (Confidence: 95.73%)
+  - https://kaggle.com                  -> Legitimate (Confidence: 90.22%)
+  - https://developer.mozilla.org       -> Legitimate (Confidence: 88.70%)
+  - https://docs.oracle.com             -> Legitimate (Confidence: 96.98%)
+  - https://python.org/downloads        -> Legitimate (Confidence: 99.29%)
+  - https://huggingface.co/models       -> Legitimate (Confidence: 99.36%)
+
+5. GENERALIZATION TEST ON UNSEEN PHISHING SAMPLE
+--------------------------------------------------------------------------------
+- Custom Decoy URL  : http://paypal-login-verification.example/login -> Phishing (Confidence: 97.08%)
+- Test Phishing Rate: 19/20 (95.0%)
+================================================================================
