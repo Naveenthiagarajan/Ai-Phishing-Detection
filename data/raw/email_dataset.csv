@@ -1,0 +1,601 @@
+text,label
+URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+Immediate action required: Your account password has expired. Click below to renew.,0
+Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"Dear user, please update your office login security tokens using this authentication tool.",0
+Important: Critical system update required for all windows users. Install the patch immediately.,0
+Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Dear student, your final grades for the semester are now posted on the university portal.",1
+"Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-1] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-1] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-1] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-1] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-1] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-1] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-1] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-1] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-1] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-1] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-1] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-1] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-1] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-1] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-1] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-1] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-1] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-1] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-1] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-1] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v1): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v1): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v1): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v1): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v1): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v1): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v1): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v1): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v1): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v1): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v1): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v1): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v1): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v1): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v1): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v1): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v1): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v1): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v1): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v1): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-2] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-2] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-2] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-2] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-2] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-2] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-2] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-2] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-2] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-2] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-2] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-2] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-2] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-2] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-2] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-2] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-2] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-2] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-2] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-2] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v2): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v2): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v2): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v2): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v2): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v2): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v2): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v2): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v2): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v2): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v2): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v2): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v2): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v2): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v2): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v2): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v2): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v2): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v2): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v2): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-3] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-3] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-3] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-3] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-3] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-3] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-3] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-3] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-3] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-3] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-3] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-3] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-3] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-3] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-3] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-3] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-3] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-3] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-3] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-3] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v3): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v3): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v3): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v3): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v3): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v3): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v3): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v3): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v3): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v3): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v3): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v3): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v3): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v3): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v3): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v3): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v3): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v3): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v3): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v3): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-4] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-4] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-4] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-4] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-4] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-4] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-4] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-4] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-4] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-4] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-4] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-4] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-4] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-4] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-4] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-4] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-4] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-4] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-4] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-4] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v4): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v4): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v4): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v4): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v4): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v4): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v4): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v4): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v4): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v4): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v4): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v4): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v4): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v4): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v4): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v4): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v4): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v4): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v4): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v4): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-5] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-5] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-5] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-5] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-5] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-5] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-5] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-5] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-5] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-5] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-5] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-5] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-5] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-5] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-5] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-5] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-5] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-5] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-5] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-5] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v5): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v5): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v5): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v5): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v5): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v5): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v5): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v5): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v5): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v5): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v5): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v5): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v5): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v5): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v5): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v5): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v5): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v5): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v5): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v5): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-6] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-6] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-6] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-6] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-6] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-6] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-6] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-6] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-6] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-6] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-6] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-6] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-6] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-6] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-6] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-6] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-6] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-6] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-6] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-6] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v6): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v6): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v6): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v6): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v6): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v6): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v6): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v6): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v6): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v6): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v6): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v6): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v6): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v6): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v6): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v6): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v6): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v6): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v6): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v6): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-7] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-7] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-7] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-7] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-7] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-7] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-7] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-7] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-7] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-7] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-7] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-7] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-7] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-7] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-7] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-7] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-7] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-7] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-7] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-7] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v7): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v7): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v7): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v7): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v7): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v7): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v7): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v7): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v7): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v7): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v7): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v7): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v7): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v7): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v7): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v7): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v7): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v7): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v7): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v7): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-8] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-8] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-8] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-8] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-8] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-8] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-8] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-8] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-8] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-8] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-8] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-8] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-8] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-8] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-8] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-8] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-8] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-8] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-8] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-8] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v8): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v8): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v8): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v8): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v8): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v8): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v8): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v8): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v8): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v8): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v8): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v8): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v8): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v8): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v8): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v8): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v8): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v8): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v8): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v8): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-9] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-9] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-9] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-9] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-9] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-9] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-9] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-9] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-9] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-9] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-9] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-9] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-9] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-9] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-9] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-9] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-9] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-9] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-9] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-9] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v9): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v9): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v9): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v9): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v9): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v9): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v9): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v9): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v9): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v9): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v9): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v9): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v9): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v9): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v9): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v9): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v9): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v9): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v9): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v9): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-10] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-10] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-10] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-10] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-10] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-10] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-10] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-10] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-10] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-10] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-10] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-10] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-10] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-10] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-10] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-10] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-10] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-10] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-10] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-10] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v10): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v10): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v10): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v10): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v10): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v10): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v10): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v10): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v10): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v10): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v10): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v10): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v10): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v10): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v10): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v10): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v10): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v10): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v10): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v10): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-11] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-11] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-11] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-11] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-11] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-11] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-11] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-11] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-11] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-11] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-11] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-11] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-11] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-11] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-11] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-11] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-11] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-11] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-11] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-11] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v11): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v11): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v11): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v11): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v11): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v11): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v11): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v11): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v11): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v11): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v11): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v11): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v11): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v11): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v11): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v11): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v11): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v11): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v11): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v11): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-12] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-12] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-12] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-12] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-12] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-12] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-12] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-12] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-12] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-12] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-12] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-12] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-12] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-12] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-12] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-12] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-12] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-12] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-12] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-12] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v12): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v12): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v12): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v12): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v12): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v12): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v12): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v12): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v12): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v12): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v12): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v12): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v12): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v12): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v12): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v12): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v12): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v12): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v12): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v12): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-13] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-13] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-13] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-13] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-13] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-13] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-13] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-13] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-13] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-13] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-13] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-13] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-13] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-13] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-13] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-13] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-13] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-13] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-13] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-13] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v13): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v13): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v13): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v13): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v13): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v13): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v13): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v13): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v13): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v13): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v13): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v13): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v13): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v13): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v13): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v13): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v13): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v13): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v13): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v13): Hello, your payment for the cloud services has been received. Thank you for your business.",1
+[URGENT-REF-14] URGENT: Your account has been suspended! Please click here to verify your identity immediately.,0
+"[URGENT-REF-14] Dear customer, we detected unusual login activity on your bank account. Secure your funds now by visiting this link.",0
+[URGENT-REF-14] Update your PayPal password right away. Fail to do so will result in permanent account termination.,0
+[URGENT-REF-14] Your package delivery is pending. Pay the shipping fee of $1.50 at this portal to release the item.,0
+[URGENT-REF-14] Action Required: Confirm your billing information to avoid interruption of your Netflix subscription.,0
+[URGENT-REF-14] Invoices due: Please review the attached invoice and pay immediately to avoid legal consequences.,0
+[URGENT-REF-14] You have won a $1000 Amazon gift card! Click here to claim your reward before it expires.,0
+[URGENT-REF-14] SECURITY NOTICE: Unauthorized attempts to log in to your Microsoft account. Reset password here.,0
+"[URGENT-REF-14] Dear employee, your HR profile needs immediate updates. Please sign in to the portal.",0
+[URGENT-REF-14] IRS tax refund notice: You are eligible for a refund of $480. Submit your bank details now.,0
+[URGENT-REF-14] Urgent notice: Verify your cryptocurrency wallet recovery phrase on this secure page.,0
+[URGENT-REF-14] Immediate action required: Your account password has expired. Click below to renew.,0
+[URGENT-REF-14] Congratulations! You are selected for a work-from-home job offering $50 per hour. Register now.,0
+[URGENT-REF-14] Your Apple ID has been locked for security reasons. Verify your credit card details to unlock.,0
+[URGENT-REF-14] Notice: Your Google Workspace storage is full. Buy extra space or your emails will be blocked.,0
+[URGENT-REF-14] Attention: Your domain registration is expiring today. Renew immediately via this link.,0
+"[URGENT-REF-14] Dear user, please update your office login security tokens using this authentication tool.",0
+[URGENT-REF-14] Important: Critical system update required for all windows users. Install the patch immediately.,0
+[URGENT-REF-14] Win a free iPhone 15! Complete this quick 2-minute survey to enter the prize draw.,0
+[URGENT-REF-14] ALERT: Someone changed your security question. Verify if this was you by checking here.,0
+"Notice (v14): Hi team, here is the weekly project sync agenda. Looking forward to our meeting tomorrow morning.",1
+"Notice (v14): Dear candidate, thank you for applying to our software engineering role. We would like to schedule a call.",1
+Notice (v14): Your monthly electricity bill is now available. Log in to your utility portal to view the details.,1
+"Notice (v14): Hi John, can you please review this draft proposal and send back your edits by Friday afternoon?",1
+Notice (v14): Thanks for your order! Your purchase from Bookstore is confirmed. Your tracking number is attached.,1
+"Notice (v14): Hi team, please find the minutes from today's sprint planning meeting attached. Let me know if I missed anything.",1
+"Notice (v14): Hello, your annual dental checkup is scheduled for next Tuesday at 10:00 AM. Please call to reschedule.",1
+"Notice (v14): Hi, I completed the updates to the repository. The unit tests are now passing on the master branch.",1
+"Notice (v14): Dear subscriber, your subscription has been successfully renewed. Your receipt is attached below.",1
+"Notice (v14): Hi mom, just checking in to see how you are doing. Let me know when you have time for a phone call.",1
+Notice (v14): Notification: You have received a message from your manager regarding the Q3 objectives.,1
+"Notice (v14): Hello, please find the slides for the security training presentation attached. Completion is due by end of month.",1
+"Notice (v14): Hi, I was wondering if we could move our lunch meeting to 1:00 PM today. Let me know if that works.",1
+"Notice (v14): Dear student, your final grades for the semester are now posted on the university portal.",1
+"Notice (v14): Hi team, the office will be closed on Friday for the public holiday. Have a wonderful weekend!",1
+"Notice (v14): Hello, thanks for subscribing to our tech newsletter. Here is your weekly digest of top stories.",1
+"Notice (v14): Dear customer, your feedback is valuable. Please rate your recent customer support experience.",1
+"Notice (v14): Hi, can we schedule a brief 10-minute sync on the database migration plan later today?",1
+"Notice (v14): Hi all, the server maintenance is completed successfully. All services are back online.",1
+"Notice (v14): Hello, your payment for the cloud services has been received. Thank you for your business.",1

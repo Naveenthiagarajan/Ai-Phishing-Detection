@@ -75,6 +75,7 @@ def main() -> None:
     print(f"Phishing Prob    : {report['prob_phishing']*100:.2f}%")
     print(f"Optimal Threshold: {report['optimal_threshold']*100:.2f}%")
     print(f"Model Employed   : {report['model_name']}")
+    print(f"Source           : {report.get('prediction_source', report.get('source', 'Machine Learning Model'))}")
     print("="*40)
 
     # 2. Display Feature Details
@@ -101,30 +102,34 @@ def main() -> None:
     print("SHAP MODEL EXPLAINABILITY REPORT")
     print("="*40)
     
-    contributions = shap_info.get("contributions", {})
-    if contributions:
-        print("Feature Contributions (Sorted by Magnitude of Impact):")
-        for feat, val in contributions.items():
-            direction = "Towards Phishing [PHISH]" if val > 0 else "Towards Legitimate [SAFE]"
-            print(f"  - {feat:<28}: {val:+.4f} ({direction})")
-
-        print("\nLexical Threat Indicators (Drive towards Phishing):")
-        pos_inds = shap_info.get("positive_indicators", [])
-        if pos_inds:
-            for feat in pos_inds:
-                print(f"  - [WARNING] {feat} shows a positive attribution score.")
-        else:
-            print("  - None detected.")
-
-        print("\nLegitimate indicators (Drive towards SAFE):")
-        neg_inds = shap_info.get("negative_indicators", [])
-        if neg_inds:
-            for feat in neg_inds:
-                print(f"  - [SAFE] {feat} shows a protective negative attribution score.")
-        else:
-            print("  - None detected.")
+    pred_src = report.get("prediction_source", report.get("source", "Machine Learning Model"))
+    if pred_src in ("Prediction Cache", "Local Reputation Database"):
+        print(f"SHAP explanation bypassed (Resolved via {pred_src}).")
     else:
-        print("[WARNING] SHAP explanation was not constructed during training.")
+        contributions = shap_info.get("contributions", {})
+        if contributions:
+            print("Feature Contributions (Sorted by Magnitude of Impact):")
+            for feat, val in contributions.items():
+                direction = "Towards Phishing [PHISH]" if val > 0 else "Towards Legitimate [SAFE]"
+                print(f"  - {feat:<28}: {val:+.4f} ({direction})")
+
+            print("\nLexical Threat Indicators (Drive towards Phishing):")
+            pos_inds = shap_info.get("positive_indicators", [])
+            if pos_inds:
+                for feat in pos_inds:
+                    print(f"  - [WARNING] {feat} shows a positive attribution score.")
+            else:
+                print("  - None detected.")
+
+            print("\nLegitimate indicators (Drive towards SAFE):")
+            neg_inds = shap_info.get("negative_indicators", [])
+            if neg_inds:
+                for feat in neg_inds:
+                    print(f"  - [SAFE] {feat} shows a protective negative attribution score.")
+            else:
+                print("  - None detected.")
+        else:
+            print("[WARNING] SHAP explanation was not constructed during training.")
     print("="*40)
 
 

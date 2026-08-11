@@ -332,7 +332,7 @@ def main() -> None:
             shap_explainer = shap.LinearExplainer(best_model, background_summary)
         print("[INFO] Successfully generated SHAP explainer.")
     except Exception as e:
-        print(f"[WARNING] Could not construct SHAP explainer: {e}")
+        raise RuntimeError(f"Could not construct SHAP explainer: {e}. Aborting training.")
 
     # 8.5 Permutation Feature Importance & Bias Audit
     print("\n--- STEP 8.5: PERMUTATION FEATURE IMPORTANCE ---")
@@ -445,10 +445,17 @@ def main() -> None:
 
     # 10. Save complete deployment bundle
     print("\n--- STEP 10: SAVING MODEL BUNDLE ---")
+    
+    # Enforce SHAP explainer exists before serialization
+    if shap_explainer is None:
+        raise ValueError("SHAP explainer was not successfully constructed. Aborting training.")
+        
     model_bundle = {
         "model": best_model,
         "model_name": best_model_name,
         "feature_cols": feature_cols,
+        "feature_names": feature_cols,
+        "feature_order": feature_cols,
         "tld_mapping": tld_mapping,
         "optimal_threshold": best_threshold,
         "training_date": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
@@ -461,10 +468,30 @@ def main() -> None:
             "roc_auc": best_metrics["roc_auc"],
             "balanced_accuracy": best_metrics["balanced_accuracy"],
             "mcc": best_metrics["mcc"]
+        },
+        "training_metrics": {
+            "accuracy": best_metrics["accuracy"],
+            "precision": best_metrics["precision"],
+            "recall": best_metrics["recall"],
+            "f1": best_metrics["f1"],
+            "roc_auc": best_metrics["roc_auc"],
+            "balanced_accuracy": best_metrics["balanced_accuracy"],
+            "mcc": best_metrics["mcc"]
         }
     }
+    
+    # Verify the bundle contains required keys
+    required_keys = ["model", "feature_names", "feature_order", "optimal_threshold", "shap_explainer", "training_metrics"]
+    for key in required_keys:
+        if key not in model_bundle or model_bundle[key] is None:
+            raise ValueError(f"Model bundle missing required key: {key}. Aborting training.")
+            
     model_save_path = "models/phishing_model.joblib"
-    joblib.dump(model_bundle, model_save_path)
+    try:
+        joblib.dump(model_bundle, model_save_path)
+    except Exception as serialization_err:
+        raise RuntimeError(f"SHAP serialization failed during joblib dump: {serialization_err}. Aborting training.")
+        
     print(f"[INFO] Complete deployment model bundle saved successfully to {model_save_path}")
 
     # Display final metrics

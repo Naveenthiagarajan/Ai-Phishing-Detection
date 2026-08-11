@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Phishing Shield - Threat Intelligence Gateway</title>
+    <!-- Google Fonts: Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Bundle -->
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <i class="fa-solid fa-shield-halved brand-icon"></i>
+                <div class="brand-text">
+                    <h2>PHISH.SHIELD</h2>
+                    <span>AI SECURITY CORE</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-menu">
+                <a href="#" class="menu-item active" data-tab="overview">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Overview</span>
+                </a>
+                <a href="#" class="menu-item" data-tab="url-scan">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>URL Scanner</span>
+                </a>
+                <a href="#" class="menu-item" data-tab="email-scan">
+                    <i class="fa-solid fa-envelope-open-text"></i>
+                    <span>Email Scanner</span>
+                </a>
+                <a href="#" class="menu-item" data-tab="combined-scan">
+                    <i class="fa-solid fa-crosshairs"></i>
+                    <span>Combined Scanner</span>
+                </a>
+                <a href="#" class="menu-item" data-tab="cache-history">
+                    <i class="fa-solid fa-database"></i>
+                    <span>Cache & History</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="version-tag">
+                    <i class="fa-solid fa-code-branch"></i>
+                    <span>Version 2.0.0 (Unified)</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Status Bar -->
+            <header class="status-bar">
+                <div class="status-title">
+                    <h1 id="page-title">Dashboard Overview</h1>
+                    <span id="page-subtitle">Real-time threat intelligence and metrics gateway</span>
+                </div>
+                
+                <div class="health-indicators">
+                    <div class="indicator" id="health-api">
+                        <span class="status-dot offline"></span>
+                        <span class="indicator-label">API Gateway</span>
+                    </div>
+                    <div class="indicator" id="health-model">
+                        <span class="status-dot offline"></span>
+                        <span class="indicator-label">AI Engine</span>
+                    </div>
+                    <div class="indicator" id="health-database">
+                        <span class="status-dot offline"></span>
+                        <span class="indicator-label">Reputation DB</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dynamic Viewport Panels -->
+            <div class="viewport-panels">
+                
+                <!-- Panel 1: Overview -->
+                <section class="panel active" id="panel-overview">
+                    <!-- Overview Telemetry Cards -->
+                    <div class="metrics-grid">
+                        <div class="glass-card metric-card">
+                            <div class="card-icon"><i class="fa-solid fa-radar"></i></div>
+                            <div class="metric-info">
+                                <span class="metric-label">Total Requests</span>
+                                <h3 id="stat-total-scans">0</h3>
+                            </div>
+                        </div>
+                        <div class="glass-card metric-card alert-phish">
+                            <div class="card-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                            <div class="metric-info">
+                                <span class="metric-label">Phishing Blocked</span>
+                                <h3 id="stat-phishing-count">0</h3>
+                            </div>
+                        </div>
+                        <div class="glass-card metric-card alert-legit">
+                            <div class="card-icon"><i class="fa-solid fa-circle-check"></i></div>
+                            <div class="metric-info">
+                                <span class="metric-label">Legitimate Clean</span>
+                                <h3 id="stat-legitimate-count">0</h3>
+                            </div>
+                        </div>
+                        <div class="glass-card metric-card">
+                            <div class="card-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="metric-info">
+                                <span class="metric-label">Average Latency</span>
+                                <h3 id="stat-avg-latency">0 ms</h3>
+                            </div>
+                        </div>
+                        <div class="glass-card metric-card">
+                            <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+                            <div class="metric-info">
+                                <span class="metric-label">Cache Hit Ratio</span>
+                                <h3 id="stat-cache-ratio">0.00%</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Overview Charts Section -->
+                    <div class="charts-row">
+                        <div class="glass-card chart-card flex-1">
+                            <h3><i class="fa-solid fa-chart-pie header-icon"></i>Threat Distribution</h3>
+                            <div class="chart-wrapper">
+                                <canvas id="chart-threats"></canvas>
+                            </div>
+                        </div>
+                        <div class="glass-card chart-card flex-1">
+                            <h3><i class="fa-solid fa-chart-bar header-icon"></i>Cache Performance</h3>
+                            <div class="chart-wrapper">
+                                <canvas id="chart-cache"></canvas>
+                            </div>
+                        </div>
+                        <div class="glass-card chart-card flex-1">
+                            <h3><i class="fa-solid fa-network-wired header-icon"></i>Scan Types Distribution</h3>
+                            <div class="chart-wrapper">
+                                <canvas id="chart-scantypes"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Panel 2: URL Scanner -->
+                <section class="panel" id="panel-url-scan">
+                    <div class="glass-card scanner-card">
+                        <h3><i class="fa-solid fa-globe header-icon"></i>Scan URL for Phishing</h3>
+                        <p class="card-desc">Evaluates a URL using real-time ML classifiers, safe reputation lookup lists, and cache layers.</p>
+                        <form id="form-url-scan" class="scan-form">
+                            <div class="input-group">
+                                <i class="fa-solid fa-link input-icon"></i>
+                                <input type="url" id="input-url" placeholder="https://paypal-security-update.example/login" required>
+                                <button type="submit" id="btn-url-scan" class="btn btn-primary">
+                                    <span class="btn-text">Scan URL</span>
+                                    <span class="btn-loader hidden"><i class="fa-solid fa-circle-notch fa-spin"></i> Analyzing...</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div id="url-scan-result" class="result-container hidden">
+                        <!-- Left Result Box & Right SHAP Plot -->
+                        <div class="results-row">
+                            <!-- Left: Security Scorecard -->
+                            <div class="glass-card result-card flex-1">
+                                <h3><i class="fa-solid fa-shield-halved header-icon"></i>Security Analysis</h3>
+                                <div class="risk-score-wrapper">
+                                    <div class="risk-gauge">
+                                        <svg viewBox="0 0 36 36" class="circular-chart">
+                                            <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                            <path id="gauge-fill" class="circle" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                                            <text x="18" y="20.35" class="percentage" id="gauge-text">0%</text>
+                                        </svg>
+                                    </div>
+                                    <div class="risk-verdict">
+                                        <h4 id="url-result-prediction">UNKNOWN</h4>
+                                        <span id="url-result-risk-level">Risk Score</span>
+                                    </div>
+                                </div>
+                                <div class="details-list">
+                                    <div class="detail-item">
+                                        <span>Confidence Score</span>
+                                        <strong id="url-result-confidence">0.0%</strong>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span>Prediction Source</span>
+                                        <strong id="url-result-source">🧠 Machine Learning Model</strong>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span>Processing Latency</span>
+                                        <strong id="url-result-latency">0 ms</strong>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span>Model Classification Threshold</span>
+                                        <strong id="url-result-threshold">0.00</strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Right: SHAP Explainability -->
+                            <div class="glass-card result-card flex-2">
+                                <h3><i class="fa-solid fa-brain header-icon"></i>SHAP Feature Explainability</h3>
+                                <div class="shap-chart-wrapper">
+                                    <div id="shap-placeholder" class="chart-message">
+                                        <i class="fa-solid fa-chart-column"></i>
+                                        <p>Run model inference scan to view SHAP explains</p>
+                                    </div>
+                                    <canvas id="chart-shap" class="hidden"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom: Feature & Lexical Indicator Grids -->
+                        <div class="results-row mt-20">
+                            <!-- Left: Threat Indicators -->
+                            <div class="glass-card result-card flex-1">
+                                <h3><i class="fa-solid fa-bug header-icon"></i>Threat Indicators Detected</h3>
+                                <div id="threat-indicators-list" class="indicators-container">
+                                    <div class="no-indicator-msg"><i class="fa-solid fa-check-double text-green"></i> No critical threat anomalies detected.</div>
+                                </div>
+                            </div>
+
+                            <!-- Right: Feature List Grid -->
+                            <div class="glass-card result-card flex-2">
+                                <h3><i class="fa-solid fa-list-check header-icon"></i>Extracted Lexical Features</h3>
+                                <div class="feature-grid" id="feature-grid-list">
+                                    <!-- Populated dynamically -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Panel 3: Email Threat Scanner -->
+                <section class="panel" id="panel-email-scan">
+                    <div class="glass-card scanner-card">
+                        <h3><i class="fa-solid fa-envelope-open-text header-icon"></i>Scan Email Body</h3>
+                        <p class="card-desc">Checks email text via custom NLP TF-IDF classifiers, extracts and inspects all embedded URLs, and calculates unified combined threat ratings.</p>
+                        <form id="form-email-scan" class="scan-form">
+                            <div class="textarea-group">
+                                <textarea id="input-email-body" rows="8" placeholder="Paste raw email content or header here..." required></textarea>
+                            </div>
+                            <div class="form-actions align-right">
+                                <button type="submit" id="btn-email-scan" class="btn btn-primary btn-large">
+                                    <span class="btn-text">Analyze Email</span>
+                                    <span class="btn-loader hidden"><i class="fa-solid fa-circle-notch fa-spin"></i> Preprocessing & Running NLP...</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div id="email-scan-result" class="result-container hidden">
+                        <div class="results-row">
+                            <!-- Left: Email Threat Verdict Card -->
+                            <div class="glass-card result-card flex-1">
+                                <h3><i class="fa-solid fa-shield-halved header-icon"></i>Email NLP Verdict</h3>
+                                <div class="verdict-banner" id="email-verdict-banner">
+                                    <i class="fa-solid fa-circle-exclamation verdict-icon"></i>
+                                    <div class="verdict-text-wrapper">
+                                        <h4 id="email-result-prediction">UNKNOWN</h4>
+                                        <span id="email-result-risk-level">Risk Level</span>
+                                    </div>
+                                </div>
+                                <div class="details-list mt-15">
+                                    <div class="detail-item">
+                                        <span>NLP Text Threat Score</span>
+                                        <strong id="email-result-confidence">0.0%</strong>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span>Integrated Combined Risk</span>
+                                        <strong id="email-result-combined-score">0.00</strong>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span>Processing Latency</span>
+                                        <strong id="email-result-latency">0 ms</strong>
+                                    </div>
+                                </div>
+                                <div class="keywords-list-wrapper mt-20">
+                                    <h5>Threat Trigger Keywords Detected:</h5>
+                                    <div id="email-threat-keywords" class="keywords-container">
+                                        <!-- Keywords list -->
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Right: Extracted Link Scans -->
+                            <div class="glass-card result-card flex-2">
+                                <h3><i class="fa-solid fa-link header-icon"></i>Extracted URL Security Audits</h3>
+                                <div class="urls-audit-container">
+                                    <div class="urls-audit-table-wrapper">
+                                        <table class="urls-audit-table">
+                                            <thead>
+                                                <tr>
+                                                    <th>Extracted URL</th>
+                                                    <th>Prediction</th>
+                                                    <th>Confidence</th>
+                                                    <th>Source</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="email-extracted-urls-list">
+                                                <!-- Dynamic URL entries -->
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="explanation-box mt-15">
+                                        <h5>Gateway Explanation Summary:</h5>
+                                        <p id="email-result-explanation">No explanation details available.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Panel 4: Combined Threat Scanner -->
+                <section class="panel" id="panel-combined-scan">
+                    <div class="glass-card scanner-card">
+                        <h3><i class="fa-solid fa-crosshairs header-icon"></i>Joint Combined Scan Analysis</h3>
+                        <p class="card-desc">Evaluate an email body and an explicitly passed landing URL in a unified context. Excellent for scanning suspected landing pages along with their phishing source emails.</p>
+                        <form id="form-combined-scan" class="scan-form">
+                            <div class="input-group mb-15">
+                                <i class="fa-solid fa-link input-icon"></i>
+                                <input type="url" id="input-combined-url" placeholder="Explicit Landing page URL (optional if email body contains URL)">
+                            </div>
+                            <div class="textarea-group">
+                                <textarea id="input-combined-email" rows="6" placeholder="Email body content (optional if URL is supplied)"></textarea>
+                            </div>
+                            <div class="form-actions align-right mt-15">
+                                <button type="submit" id="btn-combined-scan" class="btn btn-primary btn-large">
+                                    <span class="btn-text">Run Combined Scan</span>
+                                    <span class="btn-loader hidden"><i class="fa-solid fa-circle-notch fa-spin"></i> Running Joint Risk Engines...</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div id="combined-scan-result" class="result-container hidden">
+                        <div class="glass-card result-card">
+                            <h3><i class="fa-solid fa-magnifying-glass-chart header-icon"></i>Joint Threat Intelligence Synthesis</h3>
+                            <div class="verdict-banner" id="combined-verdict-banner">
+                                <i class="fa-solid fa-circle-exclamation verdict-icon"></i>
+                                <div class="verdict-text-wrapper">
+                                    <h4 id="combined-result-prediction">UNKNOWN</h4>
+                                    <span id="combined-result-risk-level">Risk Level</span>
+                                </div>
+                            </div>
+                            
+                            <div class="results-row mt-20">
+                                <div class="flex-1 details-list">
+                                    <div class="detail-item">
+                                        <span>Consolidated Threat Score</span>
+                                        <strong id="combined-result-score">0.00</strong>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span>Overall Risk Rating</span>
+                                        <strong id="combined-result-rating">Low Risk</strong>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span>Processing Latency</span>
+                                        <strong id="combined-result-latency">0 ms</strong>
+                                    </div>
+                                </div>
+                                <div class="flex-2 reasoning-box">
+                                    <h5>Threat Reason Summary & Decision Logic:</h5>
+                                    <p id="combined-result-reasoning">No decision reasoning loaded.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Panel 5: Cache & History -->
+                <section class="panel" id="panel-cache-history">
+                    <div class="glass-card stats-overview-card">
+                        <h3><i class="fa-solid fa-database header-icon"></i>Prediction Cache Telemetry</h3>
+                        <p class="card-desc">Displays storage levels of the offline SQLite cache database (`url_prediction_cache`) andseeded reputation tables.</p>
+                        <div class="cache-metrics-grid mt-15">
+                            <div class="cache-metric-item">
+                                <span class="cache-metric-label">Cached Scan Entries</span>
+                                <h4 id="cache-stat-urls-count">0</h4>
+                            </div>
+                            <div class="cache-metric-item">
+                                <span class="cache-metric-label">Reputation Seeding Domain List</span>
+                                <h4 id="cache-stat-reputation-count">0</h4>
+                            </div>
+                            <div class="cache-metric-item">
+                                <span class="cache-metric-label">Cache Lookup Hits</span>
+                                <h4 id="cache-stat-hits">0</h4>
+                            </div>
+                            <div class="cache-metric-item">
+                                <span class="cache-metric-label">Cache Lookup Misses</span>
+                                <h4 id="cache-stat-misses">0</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card history-card mt-20">
+                        <h3><i class="fa-solid fa-clock-rotate-left header-icon"></i>Recent Scans Transaction Log</h3>
+                        <div class="history-table-wrapper">
+                            <table class="history-table">
+                                <thead>
+                                    <tr>
+                                        <th>Target URL</th>
+                                        <th>Prediction Verdict</th>
+                                        <th>Confidence</th>
+                                        <th>Risk score</th>
+                                        <th>Model / Solver</th>
+                                        <th>Logged Timestamp (UTC)</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="history-logs-tbody">
+                                    <!-- Dynamic rows loaded here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+                
+            </div>
+        </main>
+    </div>
+
+    <!-- Error Popup Toast Container -->
+    <div id="error-toast" class="toast hidden">
+        <div class="toast-content">
+            <i class="fa-solid fa-circle-exclamation toast-icon"></i>
+            <div class="toast-message">
+                <h4>API Connection Error</h4>
+                <p id="toast-error-message">Unable to connect to the backend.</p>
+            </div>
+            <button id="btn-close-toast" class="toast-close-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </div>
+
+    <!-- Modular JS Connector Scripts -->
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/charts.js"></script>
+    <script src="/static/js/metrics.js"></script>
+    <script src="/static/js/url-scanner.js"></script>
+    <script src="/static/js/email-scanner.js"></script>
+</body>
+</html>
